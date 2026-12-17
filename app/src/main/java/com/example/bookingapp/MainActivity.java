@@ -17,6 +17,12 @@ import android.content.Intent;
 import android.widget.EditText;
 import android.widget.Toast;
 
+//Data imports
+import com.example.bookingapp.data.UserRepository;
+import com.example.bookingapp.model.User;
+import com.example.bookingapp.employee.employee_dashboard;
+import com.example.bookingapp.manager.manager_dashboard;
+
 
 
 public class MainActivity extends AppCompatActivity {
